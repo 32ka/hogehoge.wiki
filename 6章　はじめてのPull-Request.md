@@ -1,0 +1,16 @@
+# Pull Request
+# Pull Requestを送る準備
+## 修正するソースコードを確認
+## Fork
+## clone
+## branch
+## コードを追加
+## 変更をコミット
+## リモートブランチを作成
+# Pull Requestを送る
+# Pull Requestをより効果的に使う方法
+## 開発途中に送る
+- [WIP]
+- タスクリスト
+## Forkせずにブランチから送る
+
