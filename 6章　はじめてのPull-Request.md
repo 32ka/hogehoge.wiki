@@ -1,6 +1,6 @@
-- Pull Request
-- Pull Requestを送る準備
-* 修正するソースコードを確認
+* Pull Request
+* Pull Requestを送る準備
+** 修正するソースコードを確認
 -- Fork
 -- clone
 -- branch
