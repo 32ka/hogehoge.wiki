@@ -10,10 +10,10 @@
 
 ### Pull Requestを送る
 ### Pull Requestをより効果的に使う方法
-- 開発途中に送る
+- 開発途中にPull Requestを送る
  - [WIP]
  - タスクリスト
-- Forkせずにブランチから送る
+- ForkせずにブランチからPull Requestを送る
 
 ### リポジトリのメンテナンス
 - リポジトリのFork、clone
