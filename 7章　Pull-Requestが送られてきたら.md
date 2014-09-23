@@ -3,7 +3,7 @@
 * コードレビュー
  * Unified
  * Split
-* 画像の差分を確認 https://github.com/32ka/hogehoge/pull/4
+* 画像の差分を確認 （https://github.com/32ka/hogehoge/pull/4）
  * 2-up
  * Swipe
  * Onion Skin
