@@ -1,6 +1,8 @@
 ### Pull Requestを取り込む方法
 ### Pull Requestを取り込む準備
 * コードレビュー
+ * Unified
+ * Split
 * 画像の差分を確認
  * 2-up
  * Swipe
