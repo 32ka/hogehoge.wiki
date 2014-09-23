@@ -9,7 +9,7 @@
 
 ### Pull Requestを送る
 ### Pull Requestをより効果的に使う方法
-- 開発途中にPull Requestを送る
+- 開発途中にPull Requestを送る ( https://github.com/32ka/hogehoge/pull/2 )
  - [WIP]
  - タスクリスト
 - ForkせずにブランチからPull Requestを送る
