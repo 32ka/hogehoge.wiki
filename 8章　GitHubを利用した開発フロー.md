@@ -24,14 +24,26 @@
 
 ### Git Flow
  * 流れ
-  * 新しい作業はdevelopからブランチを作成
-  * 作業終了後はdevelopにマージ
+  * 新しい作業はdevelopからfeatureブランチを作成
+  * Pull Requestを投げてdevelopにマージ
   * developブランチからリリースブランチを作成
   * リリースブランチをmasterにマージし、タグを打ってリリース
   * リリースしたものにバグがあればhotfixブランチで修正
 
  * ブランチの違い
-  * masterブランチ（常に正常にソフトウェアが動作する状態のブランチ）
-  * developブランチ（開発用ブランチ）
-  * featureブランチ（開発者が直接コードを変更してコミットするブランチ ）
+  * masterブランチ
+
+常に正常にソフトウェアが動作する状態のブランチ
+
+  * developブランチ
+開発用ブランチ
+  * feature
+ブランチ開発者が直接コードを変更してコミットするブランチ
+
+  * releaseブランチ
+リリース作業をするためのブランチ
+  * hotfixブランチ
+緊急的に対処しなければいけない時に作成するブランチ
+
 ※ http://amewiki.cadc.cyberagent.local/pages/viewpage.action?pageId=18665948
+
