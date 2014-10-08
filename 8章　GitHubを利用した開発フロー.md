@@ -23,3 +23,15 @@
  * Pull Requestをためないようにする
 
 ### Git Flow
+ * 流れ
+  * 新しい作業はdevelopからブランチを作成
+  * 作業終了後はdevelopにマージ
+  * developブランチからリリースブランチを作成
+  * リリースブランチをmasterにマージし、タグを打ってリリース
+  * リリースしたものにバグがあればhotfixブランチで修正
+
+ * ブランチの違い
+  * masterブランチ（常に正常にソフトウェアが動作する状態のブランチ）
+  * developブランチ（開発用ブランチ）
+  * featureブランチ（開発者が直接コードを変更してコミットするブランチ ）
+※ http://amewiki.cadc.cyberagent.local/pages/viewpage.action?pageId=18665948
