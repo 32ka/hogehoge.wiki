@@ -48,5 +48,3 @@
   * masterから作成
   * master, developへマージ
 
-※ http://amewiki.cadc.cyberagent.local/pages/viewpage.action?pageId=18665948
-
